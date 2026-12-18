@@ -20,6 +20,8 @@ Looking for remote freelance or contract work in AI training and LLM response ev
 - **Scoring:** a 1–5 rubric on six criteria. Each response gets a written justification and is tagged with an error type from a fixed list.
 - **Results:** all three models got all 30 final answers right; the differences were in the explanations and unrequested extras. Mean scores (1–5): Claude 4.97, Gemini 4.95, ChatGPT 4.92. Language tasks were the weakest block for every model.
 
+[![Mean score by topic block](llm-eval/figures/mean_by_block.png)](llm-eval/README.md)
+
 ## 2. Catching bugs in AI-generated Pine Script
 
 [pine-script-case-study.md](pine-script-case-study.md)
