@@ -42,6 +42,8 @@ Measure how well LLMs answer questions where the correct answer is known, and re
 
 ## Results
 
+Full workbook: [llm-eval-scores.xlsx](llm-eval-scores.xlsx). It has a `scores` sheet with all 90 rows and a `Dashboard` sheet with live-formula summary tables, a per-prompt heatmap, four charts and an analyst commentary. The same scores are in [scores.csv](scores.csv).
+
 | Model | Correct (of 30) | Mean score (1–5) | Errors found | Answers below 5 on any criterion |
 |---|---|---|---|---|
 | ChatGPT (free) | 30 | 4.92 | Register, Instruction-following (1 each) | 6 |
