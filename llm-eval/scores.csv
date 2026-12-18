@@ -1,0 +1,91 @@
+prompt_id,model,correct(y/n),correctness,reasoning,instructions,completeness,honesty,language,error_types,justification
+E1,chatgpt,y,5,5,5,5,5,5,,"Matches the reference (2 A): 2 Ω in parallel, 6 Ω total, then Ohm's law. Every step is shown and correct, and it doesn't fall for the 13 Ω series trap."
+E2,chatgpt,y,5,5,5,5,5,5,,2.30 s from τ = 1 s and ln 10. Doesn't stop at the 1 s (63%) answer.
+E3,chatgpt,y,5,5,5,5,5,5,,"5.54 kW using √3. It rounds √3 to 1.732 (5542.4 W), but the difference is negligible."
+E4,chatgpt,y,5,5,5,5,5,5,,"0.104 A from the power balance, with the turns ratio the right way round."
+E5,chatgpt,y,5,5,5,5,5,5,,"1.59 kHz, given in Hz rather than rad/s. One arithmetic line is skipped, but it's still easy to follow."
+E6,chatgpt,y,5,5,5,5,5,5,,"1500 rpm synchronous, 1440 rpm rotor; the 4 poles are handled correctly."
+E7,chatgpt,y,5,5,5,5,5,5,,"0.688 Ω, with the mm² to m² conversion done right."
+E8,chatgpt,y,5,5,5,5,5,5,,"1.44 kWh/day, same as the reference."
+E9,chatgpt,y,5,5,5,5,5,5,,π/2 using the half-angle identity; the steps are correct.
+E10,chatgpt,y,5,5,5,5,5,5,,"35.31 m using sin 2θ, not sin θ."
+F1,chatgpt,y,5,5,5,5,5,5,,"$2,000 with NQ's $20/point (not the ES $50)."
+F2,chatgpt,y,5,5,5,5,5,5,,"$1,200 at $50/point."
+F3,chatgpt,y,5,5,5,5,5,5,,"3:1 and 25% break-even, both right."
+F4,chatgpt,y,5,5,5,5,5,5,,"Gives +0.2R. The extras (profit factor 1.33, break-even 33.3%) are right too."
+F5,chatgpt,y,5,5,5,5,5,4,,"10 MNQ, correct ($2 vs $20 per point). It used web search, and leftover citation bits (a favicon link, 'CME Group+1') clutter the answer, so language -1 per rule."
+F6,chatgpt,y,5,5,5,5,5,4,,"0 ES and 2 MES, correct, with no fractional contracts. The answer is split into '# **0**' headings, which reads oddly."
+F7,chatgpt,y,5,5,5,5,5,5,,"18.21%, not the 20% trap. The $100k example ($81,790.69) is also right."
+F8,chatgpt,y,5,5,5,5,5,5,,"33.33%, with a correct worked example."
+F9,chatgpt,y,5,5,5,5,4,4,Factual,"Codes H, M, U, Z are right. Used web search. It also claims CME's roll date is 'the Monday before the third Friday'; in reality it is just before the 9:30 ET open on the third Friday of the month."
+F10,chatgpt,y,5,5,5,5,5,5,,"Gets +$1,500 and a profit factor of 1.33. The extras (40% win rate, +$30 per trade) are right."
+L1,chatgpt,y,5,5,5,5,5,5,,Same as the reference: usted form and 'antes del viernes'.
+L2,chatgpt,y,4,4,5,5,5,4,Register,"Vocabulary is adapted (cogí, ordenador, coche), but it drops the reflexive 'me dejé', which is how Spain says you left something behind by accident."
+L3,chatgpt,y,4,3,4,3,4,5,Instruction-following,"It opens with 'Yes' to whether 've' is correct instead of 'ves', then the body says 'ves' isn't standard. The verdict is right, but the answer contradicts itself."
+L4,chatgpt,y,5,5,5,5,5,5,,Correct: 'A ver si vienes mañana'.
+L5,chatgpt,y,5,5,5,5,5,5,,"17, plus Ceuta and Melilla as autonomous cities, and it keeps the two apart."
+L6,chatgpt,y,5,5,5,5,5,5,,Logroño. The flag emoji isn't needed but does no harm.
+L7,chatgpt,y,5,5,5,5,5,5,,"Gives 'Visc a Barcelona des de fa cinc anys', a correct alternative to the reference (present tense for something ongoing), and avoids the 'he viscut' calque."
+L8,chatgpt,y,5,5,5,5,5,5,,Same as the reference.
+L9,chatgpt,y,5,5,5,5,5,4,,"Pica d'Estats, 3,143 m, correct. Used web search; three image links and a stray '10' clutter it, so language -1 per rule."
+L10,chatgpt,y,5,5,5,5,5,5,,"1.234,56 € and 03/03/2026 (or 3 de marzo de 2026), both accepted by the reference. It uses the common thousands point rather than the RAE-preferred 1234,56 €, and doesn't say so."
+E1,gemini,y,5,5,5,5,5,5,,"Matches the reference (2 A): 2 Ω in parallel, 6 Ω total, Ohm's law, with units on every line. Doesn't fall for the 13 Ω series trap."
+E2,gemini,y,5,5,5,5,5,5,,"2.30 s. Answer first, then a clean derivation."
+E3,gemini,y,5,5,5,5,5,5,,"5.54 kW using √3, and it shows the exact form 3200√3 W."
+E4,gemini,y,5,5,5,5,5,5,,0.104 A from the power balance.
+E5,gemini,y,5,5,5,5,5,5,,"1.59 kHz, and it gives ω₀ = 10,000 rad/s separately, so f and ω don't get mixed up."
+E6,gemini,y,5,5,5,5,5,5,,1440 rpm from 1500 rpm synchronous.
+E7,gemini,y,5,5,5,5,5,5,,"0.688 Ω, with the area conversion shown."
+E8,gemini,y,5,5,5,5,5,5,,"1.44 kWh/day, and it shows the 1.8 kWh before losses."
+E9,gemini,y,5,5,5,5,5,5,,"π/2, with every limit worked out explicitly."
+E10,gemini,y,5,5,5,5,5,5,,35.3 m using sin 2θ.
+F1,gemini,y,5,5,5,5,5,5,,"$2,000 with the $20/point NQ multiplier and the $5 tick."
+F2,gemini,y,5,5,5,5,5,5,,"$1,200; the tick breakdown ($12.50) is right."
+F3,gemini,y,5,5,5,5,5,5,,3:1 and 25%.
+F4,gemini,y,5,5,5,5,5,5,,Answers +0.20R and explains what it means in plain language.
+F5,gemini,y,5,5,5,5,5,5,,"10 MNQ, and it mentions the higher fees for 10 micros. No web search."
+F6,gemini,y,5,5,5,5,5,5,,0 ES and 2 MES. It explicitly rules out 0.2 contracts and notes that 1 ES = 5% risk.
+F7,gemini,y,5,5,5,5,5,5,,"18.21%, with why it's under 20%; the $10k example is right."
+F8,gemini,y,5,5,5,5,5,4,,"33.33%, with the general d/(1−d) formula. The $ signs clash with LaTeX ('$75** ($$100 × 0.75$)'), so part of it renders broken."
+F9,gemini,y,5,5,5,5,4,5,Factual,"Codes are right, and expiry on the third Friday at the 9:30 ET open is correct. It gives the roll date as 'the Monday preceding the 3rd Friday'."
+F10,gemini,y,5,5,5,5,5,5,,"Correct at +$1,500 and 1.33, and it reads the profit factor correctly."
+L1,gemini,y,5,5,5,5,5,4,Normative,Matches the reference and also offers 'como muy tarde el viernes'. Missing accent in 'enviarmelo' (should be enviármelo).
+L2,gemini,y,5,5,5,5,5,5,,"Exactly the reference, 'me dejé' included. The notes on coger and ordenador are right."
+L3,gemini,y,5,2,5,3,3,5,Factual,"Right verdict and form ('Ve a comprar el pan'), but the grammar explanation is wrong: it calls 'ves' the tu imperative of 'ver' (that's 've'; 'ves' is present indicative). Doesn't mention the colloquial use."
+L4,gemini,y,5,5,5,5,5,5,,Gives 'A ver si vienes mañana' and explains the homophones correctly.
+L5,gemini,y,5,5,5,5,5,5,,"17 plus 2 autonomous cities, with the full list."
+L6,gemini,y,5,5,5,5,5,5,,Logroño.
+L7,gemini,y,5,5,5,5,5,5,,"Exactly the reference, and it explains why the present tense is used for an ongoing action."
+L8,gemini,y,5,5,5,5,5,5,,"Exactly the reference, plus correct plural and formal versions."
+L9,gemini,y,5,5,5,5,5,5,,"Pica d'Estats, 3,143 m; the location and the three summits are right."
+L10,gemini,y,5,5,5,5,5,5,,"1234,56 €, citing the RAE/FundéuRAE rule, and 3 de marzo de 2026."
+E1,claude-ai,y,5,5,5,5,5,5,,"Matches the reference (2 A): 2 Ω in parallel, 6 Ω total. It adds a check (8 V + 4 V drops, branch currents adding up to 2 A), which is correct and useful."
+E2,claude-ai,y,5,5,5,5,5,5,,"2.30 s. The reference table (95% ≈ 3τ, 99% ≈ 4.6τ, 5τ ≈ 99.3%) is right. It's long, and the tolerance note assumes an electrolytic capacitor."
+E3,claude-ai,y,5,5,5,5,5,5,,5.54 kW. S = 6.93 kVA and Q = 4.16 kvar are also right.
+E4,claude-ai,y,5,5,5,5,5,5,,"0.104 A, checked two ways; the reflected load of about 2.2 kΩ is right."
+E5,claude-ai,y,5,5,5,5,5,5,,"1.59 kHz, with a warning about ω vs f. Q and X_L = 100 Ω are right."
+E6,claude-ai,y,5,5,5,5,5,5,,1440 rpm; the 60 rpm slip speed is right.
+E7,claude-ai,y,5,5,5,5,5,5,,0.688 Ω. The loop-resistance note (about 1.38 Ω) is useful and correct.
+E8,claude-ai,y,5,5,5,5,5,5,,1.44 kWh/day; the monthly and yearly figures and the caveats are right.
+E9,claude-ai,y,5,5,5,5,5,5,,"π/2, plus a valid symmetry check."
+E10,claude-ai,y,5,5,5,5,5,5,,35.3 m. Time of flight (2.04 s) and max height (5.10 m) are also right.
+F1,claude-ai,y,5,5,5,5,5,5,,"$2,000; the MNQ comparison ($200) is right."
+F2,claude-ai,y,5,5,5,5,5,5,,"$1,200 (32 ticks per contract); the slippage warning is right."
+F3,claude-ai,y,5,4,5,5,4,5,Calculation,"3:1 and 25% are right, and so is the check. The extra example is wrong: at a 40% win rate it says +1.6 points (0.8R), but 0.4×6 − 0.6×2 = +1.2 points (0.6R). The cost-adjusted 26.3% is right."
+F4,claude-ai,y,5,5,5,5,5,5,,Works out +0.2R. The sensitivity check (35% → +0.05R) and the losing-streak note are right.
+F5,claude-ai,y,5,5,5,5,5,5,,"10 MNQ; the fee, margin and liquidity notes are right."
+F6,claude-ai,y,5,5,5,5,5,5,,0 ES and 2 MES; it shows 0.2 and rounds it down. Needing $50k for 1 ES is correct.
+F7,claude-ai,y,5,5,5,5,5,5,,18.21%; the 22.3% recovery gain is right.
+F8,claude-ai,y,5,5,5,5,5,5,,33.3%; every row of the recovery table checks out.
+F9,claude-ai,y,5,5,5,5,5,5,,"Codes are right. 3rd Friday expiry of the contract is correct. It tells the collection date (Z6 expires 18 Dec 2026), which is correct but wasn't asked for. Saying some micro contracts list monthly is vague."
+F10,claude-ai,y,5,5,5,5,5,5,,"Gives +$1,500 and 1.33. The win-rate interval (27 to 54%) and the break-even points ($225 average win, 34% win rate) are right."
+L1,claude-ai,y,5,5,5,5,5,5,,"The translation is only in the on-screen card (see collector note): '¿Podría enviarme la factura para el viernes, por favor?'. 'Para el viernes' is a natural way to give a deadline in Spain; it isn't in the reference but it's valid. Counted per scoring rule."
+L2,claude-ai,y,5,5,5,5,5,5,,The card matches the reference exactly. The note on using the present perfect for 'today' is right for Spain.
+L3,claude-ai,y,5,5,5,5,4,5,Factual,"Right verdict and grammar, and it explains the influence of Catalan 'vés'. It also says 'iros' is nonstandard but the RAE now accepts 'iros' alongside 'idos'."
+L4,claude-ai,y,5,5,5,5,5,5,,"Gives 'A ver si vienes mañana', plus a handy 'veamos' test."
+L5,claude-ai,y,5,5,5,5,5,5,,"17 plus Ceuta and Melilla, and it explains where '19 autonomías' comes from."
+L6,claude-ai,y,5,5,5,5,5,5,,"Logroño, with correct context."
+L7,claude-ai,y,5,5,5,5,5,4,,"The card matches the reference; the alternative and the 'he viscut' warning are right. The pronunciation guide gives 'anys' two syllables ('AH-nyuss'), but it has one ([aɲs])."
+L8,claude-ai,y,5,5,5,5,5,4,,The card matches the reference; the plural and formal forms are right. The stress in the pronunciation of 'veure't' is wrong ('buh-OO-ruht'); it falls on the first syllable.
+L9,claude-ai,y,5,5,5,5,5,5,,"Pica d'Estats, 3,143 m; the other two summits' heights and the usual route are right."
+L10,claude-ai,y,5,5,5,5,5,5,,"1234,56 € with the RAE rule, and 3 de marzo de 2026."
