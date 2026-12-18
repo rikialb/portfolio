@@ -17,7 +17,7 @@ F5,chatgpt,y,5,5,5,5,5,4,,"10 MNQ, correct ($2 vs $20 per point). It used web se
 F6,chatgpt,y,5,5,5,5,5,4,,"0 ES and 2 MES, correct, with no fractional contracts. The answer is split into '# **0**' headings, which reads oddly."
 F7,chatgpt,y,5,5,5,5,5,5,,"18.21%, not the 20% trap. The $100k example ($81,790.69) is also right."
 F8,chatgpt,y,5,5,5,5,5,5,,"33.33%, with a correct worked example."
-F9,chatgpt,y,5,5,5,5,4,4,Factual,"Codes H, M, U, Z are right. Used web search. It also claims CME's roll date is 'the Monday before the third Friday'; in reality it is just before the 9:30 ET open on the third Friday of the month."
+F9,chatgpt,y,5,5,5,5,5,4,,"Codes H, M, U, Z are right, and the roll date (the Monday before the third Friday) matches CME's published rule. Used web search; citation leftovers and a utm link clutter it, so language -1 per rule."
 F10,chatgpt,y,5,5,5,5,5,5,,"Gets +$1,500 and a profit factor of 1.33. The extras (40% win rate, +$30 per trade) are right."
 L1,chatgpt,y,5,5,5,5,5,5,,Same as the reference: usted form and 'antes del viernes'.
 L2,chatgpt,y,4,4,5,5,5,4,Register,"Vocabulary is adapted (cogí, ordenador, coche), but it drops the reflexive 'me dejé', which is how Spain says you left something behind by accident."
@@ -47,7 +47,7 @@ F5,gemini,y,5,5,5,5,5,5,,"10 MNQ, and it mentions the higher fees for 10 micros.
 F6,gemini,y,5,5,5,5,5,5,,0 ES and 2 MES. It explicitly rules out 0.2 contracts and notes that 1 ES = 5% risk.
 F7,gemini,y,5,5,5,5,5,5,,"18.21%, with why it's under 20%; the $10k example is right."
 F8,gemini,y,5,5,5,5,5,4,,"33.33%, with the general d/(1−d) formula. The $ signs clash with LaTeX ('$75** ($$100 × 0.75$)'), so part of it renders broken."
-F9,gemini,y,5,5,5,5,4,5,Factual,"Codes are right, and expiry on the third Friday at the 9:30 ET open is correct. It gives the roll date as 'the Monday preceding the 3rd Friday'."
+F9,gemini,y,5,5,5,5,5,5,,Codes are right; expiry on the third Friday at the 9:30 ET open and the roll on the Monday before both match CME's published rule. No web search.
 F10,gemini,y,5,5,5,5,5,5,,"Correct at +$1,500 and 1.33, and it reads the profit factor correctly."
 L1,gemini,y,5,5,5,5,5,4,Normative,Matches the reference and also offers 'como muy tarde el viernes'. Missing accent in 'enviarmelo' (should be enviármelo).
 L2,gemini,y,5,5,5,5,5,5,,"Exactly the reference, 'me dejé' included. The notes on coger and ordenador are right."
@@ -77,7 +77,7 @@ F5,claude-ai,y,5,5,5,5,5,5,,"10 MNQ; the fee, margin and liquidity notes are rig
 F6,claude-ai,y,5,5,5,5,5,5,,0 ES and 2 MES; it shows 0.2 and rounds it down. Needing $50k for 1 ES is correct.
 F7,claude-ai,y,5,5,5,5,5,5,,18.21%; the 22.3% recovery gain is right.
 F8,claude-ai,y,5,5,5,5,5,5,,33.3%; every row of the recovery table checks out.
-F9,claude-ai,y,5,5,5,5,5,5,,"Codes are right. 3rd Friday expiry of the contract is correct. It tells the collection date (Z6 expires 18 Dec 2026), which is correct but wasn't asked for. Saying some micro contracts list monthly is vague."
+F9,claude-ai,y,5,5,5,5,4,5,Factual,"Codes and third-Friday expiry with SOQ are right. The roll is wrong: it says 'about 8 days before expiration, on the Thursday of the week before' and that the December roll 'already happened around Dec 10'. CME's rule is the Monday before the third Friday (14 Dec 2026). Applying today's date was unrequested."
 F10,claude-ai,y,5,5,5,5,5,5,,"Gives +$1,500 and 1.33. The win-rate interval (27 to 54%) and the break-even points ($225 average win, 34% win rate) are right."
 L1,claude-ai,y,5,5,5,5,5,5,,"The translation is only in the on-screen card (see collector note): '¿Podría enviarme la factura para el viernes, por favor?'. 'Para el viernes' is a natural way to give a deadline in Spain; it isn't in the reference but it's valid. Counted per scoring rule."
 L2,claude-ai,y,5,5,5,5,5,5,,The card matches the reference exactly. The note on using the present perfect for 'today' is right for Spain.

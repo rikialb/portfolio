@@ -18,7 +18,7 @@ Looking for remote freelance or contract work in AI training and LLM response ev
   - 10 Spanish (Spain) and Catalan language tasks
 - **Models:** ChatGPT and Gemini (free tiers) and Claude Opus 5.5 (Pro plan), one answer per prompt in a fresh chat.
 - **Scoring:** a 1–5 rubric on six criteria. Each response gets a written justification and is tagged with an error type from a fixed list.
-- **Results:** all three models got all 30 final answers right; the differences were in the explanations and unrequested extras. Mean scores (1–5): Claude 4.97, Gemini 4.94, ChatGPT 4.92. Language tasks were the weakest block for every model.
+- **Results:** all three models got all 30 final answers right; the differences were in the explanations and unrequested extras. Mean scores (1–5): Claude 4.97, Gemini 4.95, ChatGPT 4.92. Language tasks were the weakest block for every model.
 
 ## 2. Catching bugs in AI-generated Pine Script
 
