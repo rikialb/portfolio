@@ -58,6 +58,16 @@ Mean score by block:
 | F (trading and risk) | 4.95 | 4.98 | 4.95 |
 | L (Spanish and Catalan) | 4.82 | 4.87 | 4.95 |
 
+![Mean score by topic block](figures/mean_by_block.png)
+
+![Mean score per prompt, heatmap](figures/heatmap_per_prompt.png)
+
+![Points lost by rubric criterion](figures/points_lost_by_criterion.png)
+
+![Error types found by model](figures/error_types.png)
+
+The figures are generated straight from [scores.csv](scores.csv) by [figures/make_figures.py](figures/make_figures.py), so anyone can rebuild and check them (`pip install matplotlib`, then `python figures/make_figures.py`).
+
 All three models got every final answer right, so "correct" does not separate them. The differences are in the explanations and the extra facts each model added. Disputed facts were checked against primary sources. CME's [published rule](https://www.cmegroup.com/trading/equity-index/rolldates.html) puts the equity roll on the Monday before the third Friday (14 Dec 2026 for the December contract): ChatGPT and Gemini had it right in F9, while Claude said "about 8 days before expiration" and told the user the roll had already happened. The RAE accepts "iros" alongside "idos", so Claude's L3 note calling it nonstandard was also wrong. The CME check reversed my first-pass F9 scores.
 
 ### Worked examples
